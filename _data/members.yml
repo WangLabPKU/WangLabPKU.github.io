@@ -203,6 +203,14 @@
   url: 
   visible: True
 
+- name: Haoxi Chen
+  role: Undergraduate
+  img: /img/members/chx.jpg
+  bio: University of Science and Technology of China
+  research: Biotechnology
+  url: 
+  visible: True
+
 - name: Fei Ge
   role: Undergraduate
   img: /img/female.png
