@@ -195,6 +195,14 @@
   url: 
   visible: True
 
+- name: Xu He
+  role: Undergraduate
+  img: /img/members/hx.jpg
+  bio: Nankai University
+  research: Biological Sciences
+  url: 
+  visible: True
+
 - name: Fei Ge
   role: Undergraduate
   img: /img/female.png
@@ -208,14 +216,6 @@
   img: /img/male.jpg
   bio: Peking University
   research: 
-  url: 
-  visible: True
-
-- name: Xu He
-  role: Undergraduate
-  img: /img/members/hx.jpg
-  bio: Nankai University
-  research: Biological Sciences
   url: 
   visible: True
 
