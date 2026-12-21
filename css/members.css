@@ -155,35 +155,3 @@
 .alumni-list b {
     font-size: 20px;
 }
-
-/* Members banner: outdoor photo pinned to the left, indoor photo pinned to the right */
-.intro-header {
-    position: relative;
-    overflow: hidden;
-    background-image: none !important;
-    background-color: #808080;
-}
-.intro-header::before,
-.intro-header::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 50%;
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-.intro-header::before {
-    left: 0;
-    background-image: url("/img/group-left.jpg");
-    background-position: left center;
-}
-.intro-header::after {
-    right: 0;
-    background-image: url("/img/group-right.jpg");
-    background-position: right center;
-}
-.intro-header .container {
-    position: relative;
-    z-index: 1;
-}
